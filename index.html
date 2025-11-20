@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Food — Landing</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#">Food<span class="text-warning">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto me-3">
+          <li class="nav-item"><a class="nav-link menu-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link menu-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link menu-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link menu-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link menu-link" href="#promo">Takeaway</a></li>
+          <li class="nav-item"><a class="nav-link menu-link" href="#testi">Testimonial</a></li>
+          <li class="nav-item"><a class="nav-link menu-link" href="#contact">Contact</a></li>
+        </ul>
+        <button id="open-cart-btn" class="btn btn-warning rounded-pill px-4 me-2">
+          <i class="fa fa-shopping-cart"></i> <span id="nav-cart-count" class="badge bg-white text-dark ms-2">0</span>
+        </button>
+        <a href="#" class="btn btn-outline-secondary d-none d-lg-inline">Sign in</a>
+      
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h1 class="fw-bold display-5">Making time a good time<br>by making food the good food.</h1>
+        <p class="mt-3 lead">
+          Start a great fast-food experience — tasty menu, fast delivery and an easy-to-use app.
+        </p>
+        <div class="mt-4">
+          <button class="btn btn-warning px-4 py-2 me-2" id="cta-order">Order Now</button>
+          <button class="btn btn-outline-warning px-4 py-2">Food Details</button>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center">
+        <img src="CSmJnTefxM 1.png" class="hero-img" alt="Hero food">
+      </div>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section id="features" class="features container text-center mt-5">
+    <h6 class="text-warning small">FEATURES</h6>
+    <h2 class="fw-bold mb-4">Food With A New Passion</h2>
+
+    <div class="row mt-4 gx-4">
+      <div class="col-md-4">
+        <div class="feature-box p-4 pre-appear">
+          <i class="fa-solid fa-bowl-food icon"></i>
+          <h5 class="fw-bold mt-3">Quality Food</h5>
+          <p class="small">Chef-prepared meals from fresh ingredients.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box p-4 pre-appear">
+          <i class="fa-solid fa-truck-fast icon"></i>
+          <h5 class="fw-bold mt-3">Fast Delivery</h5>
+          <p class="small">Hot and fresh delivered in 30 minutes.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box p-4 pre-appear">
+          <i class="fa-solid fa-star icon"></i>
+          <h5 class="fw-bold mt-3">Super Taste</h5>
+          <p class="small">Signature sauces and seasoned recipes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about container mt-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <img src="Mask Group.png" alt="About" class="img-fluid rounded-4 shadow-sm pre-appear">
+      </div>
+      <div class="col-lg-6 ps-lg-5 mt-4 mt-lg-0">
+        <h6 class="text-warning small">ABOUT US</h6>
+        <h2 class="fw-bold">Food Stalls with Persons & Product Marketing Solutions</h2>
+        <p class="mt-3">We combine quality food with excellent service and marketing to build a successful food brand.</p>
+        <button class="btn btn-warning px-4">Read More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU (6 items, 2 rows) -->
+  <section id="menu" class="menu container mt-5">
+    <div class="text-center">
+      <h6 class="text-warning small">MENU</h6>
+      <h2 class="fw-bold mb-4">Food Full of Treaty Love</h2>
+      <p class="small mx-auto w-75">Explore our signature dishes. Click the + button to add to cart.</p>
+    </div>
+
+    <div class="row g-4 mt-3">
+      <!-- row 1 -->
+      <div class="col-md-4">
+        <article class="menu-card p-3 shadow-sm pre-appear" data-id="1" data-name="Veggie Muffin" data-price="10" data-img="https://i.imgur.com/s0E2WkZ.jpeg">
+          <img src="Mask Group (1).png" class="menu-img rounded-3" alt="Veggie Muffin">
+          <h5 class="fw-bold mt-3 d-flex justify-content-between align-items-center">
+            <span>Veggie Muffin</span>
+            <span class="text-warning fw-bold">10$</span>
+          </h5>
+          <p class="small mt-2">Fresh vegetable muffin with herbs.</p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <button class="btn btn-sm btn-outline-warning view-detail">Details</button>
+            <button class="btn btn-sm btn-warning add-cart" data-id="1">+ Add</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="menu-card p-3 shadow-sm pre-appear" data-id="2" data-name="Salads" data-price="12" data-img="https://i.imgur.com/ENqVfIm.jpeg">
+          <img src="Mask Group (2).png" class="menu-img rounded-3" alt="Salads">
+          <h5 class="fw-bold mt-3 d-flex justify-content-between align-items-center">
+            <span>Salads</span>
+            <span class="text-warning fw-bold">12$</span>
+          </h5>
+          <p class="small mt-2">Seasonal salads with homemade dressing.</p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <button class="btn btn-sm btn-outline-warning view-detail">Details</button>
+            <button class="btn btn-sm btn-warning add-cart" data-id="2">+ Add</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="menu-card p-3 shadow-sm pre-appear" data-id="3" data-name="Burger" data-price="15" data-img="https://i.imgur.com/o9k4iFc.jpeg">
+          <img src="Mask Group (3).png" class="menu-img rounded-3" alt="Burger">
+          <h5 class="fw-bold mt-3 d-flex justify-content-between align-items-center">
+            <span>Burger</span>
+            <span class="text-warning fw-bold">15$</span>
+          </h5>
+          <p class="small mt-2">Juicy beef patty with special sauce.</p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <button class="btn btn-sm btn-outline-warning view-detail">Details</button>
+            <button class="btn btn-sm btn-warning add-cart" data-id="3">+ Add</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- row 2 -->
+      <div class="col-md-4">
+        <article class="menu-card p-3 shadow-sm pre-appear" data-id="4" data-name="Delmonico Steak" data-price="18" data-img="https://i.imgur.com/3r0g1rU.jpeg">
+          <img src="Mask Group (4).png" class="menu-img rounded-3" alt="Steak">
+          <h5 class="fw-bold mt-3 d-flex justify-content-between align-items-center">
+            <span>Delmonico Steak</span>
+            <span class="text-warning fw-bold">18$</span>
+          </h5>
+          <p class="small mt-2">Premium steak served with herbs and sides.</p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <button class="btn btn-sm btn-outline-warning view-detail">Details</button>
+            <button class="btn btn-sm btn-warning add-cart" data-id="4">+ Add</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="menu-card p-3 shadow-sm pre-appear" data-id="5" data-name="Egg Masala" data-price="9" data-img="https://i.imgur.com/7q2v6Qp.jpeg">
+          <img src="Mask Group (5).png" class="menu-img rounded-3" alt="Egg Masala">
+          <h5 class="fw-bold mt-3 d-flex justify-content-between align-items-center">
+            <span>Egg Masala</span>
+            <span class="text-warning fw-bold">9$</span>
+          </h5>
+          <p class="small mt-2">Spiced egg curry served with rice/bread.</p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <button class="btn btn-sm btn-outline-warning view-detail">Details</button>
+            <button class="btn btn-sm btn-warning add-cart" data-id="5">+ Add</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="menu-card p-3 shadow-sm pre-appear" data-id="6" data-name="Peach Melba" data-price="15" data-img="https://i.imgur.com/xO3k3YB.jpeg">
+          <img src="Mask Group (6).png" class="menu-img rounded-3" alt="Peach">
+          <h5 class="fw-bold mt-3 d-flex justify-content-between align-items-center">
+            <span>Peach Melba</span>
+            <span class="text-warning fw-bold">15$</span>
+          </h5>
+          <p class="small mt-2">Classic peach dessert with ice cream.</p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <button class="btn btn-sm btn-outline-warning view-detail">Details</button>
+            <button class="btn btn-sm btn-warning add-cart" data-id="6">+ Add</button>
+          </div>
+        </article>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+      <button class="btn btn-outline-warning px-4">View Full Menu</button>
+    </div>
+  </section>
+
+  <!-- BLUE SEPARATOR -->
+  <div class="separator my-5"></div>
+
+  <!-- PROMO / APP MOCKUP -->
+  <section id="promo" class="promo container my-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h6 class="text-warning small">TAKE AWAY</h6>
+        <h2 class="fw-bold">Order with our app & enjoy quick delivery</h2>
+        <p class="mt-3">Download the app for exclusive offers and faster checkout.</p>
+        <div class="mt-3">
+          <a href="#" class="btn btn-dark me-2"><i class="fa-brands fa-apple"></i> App Store</a>
+          <a href="#" class="btn btn-outline-dark"><i class="fa-brands fa-google-play"></i> Google Play</a>
+        </div>
+      </div>
+
+      <div class="col-lg-6 text-center">
+        <div class="phone-mockup mx-auto pre-appear">
+          <img src="Mask Group (7).png" class="phone-img" alt="phone">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section id="testi" class="testi container my-5 text-center">
+    <h6 class="text-warning small">TESTIMONIAL</h6>
+    <h2 class="fw-bold mb-3">Making Food great again and again</h2>
+    <p class="small w-75 mx-auto">Our customers love the taste and the fast delivery.</p>
+
+    <div id="carouselTesti" class="carousel slide mt-4" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="card border-0 shadow-sm mx-auto" style="max-width:900px;">
+            <div class="card-body">
+              <p class="card-text">"Excellent taste and quick service. Highly recommended!"</p>
+              <div class="d-flex align-items-center justify-content-center mt-4">
+                <img src="Group 114.png" class="rounded-circle me-3 testimonial-avatar" alt="avatar">
+                <div>
+                  <h6 class="mb-0">Augusta W. Reynolds</h6>
+                  <small class="text-muted">Food Reviewer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card border-0 shadow-sm mx-auto" style="max-width:900px;">
+            <div class="card-body">
+              <p class="card-text">"The app is easy and the food is always fresh."</p>
+              <div class="d-flex align-items-center justify-content-center mt-4">
+                <img src="gen-n-z7123623868441_a29b7c9e2705acbdbd83f5acd5a22d1b.jpg" class="rounded-circle me-3 testimonial-avatar" alt="avatar">
+                <div>
+                  <h6 class="mb-0">John D. Carter</h6>
+                  <small class="text-muted">Chef & Blogger</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselTesti" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselTesti" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact container my-5">
+    <div class="text-center">
+      <h6 class="text-warning small">CONTACT</h6>
+      <h2 class="fw-bold">Have a question or want to order?</h2>
+      <p class="small w-75 mx-auto">Send us a message and we'll reply soon.</p>
+    </div>
+
+    <div class="w-75 mx-auto mt-4">
+      <div class="input-group">
+        <input id="contact-msg" type="text" class="form-control p-3" placeholder="Enter your message">
+        <button id="contact-send" class="btn btn-warning px-4">Send</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-light py-4 mt-5">
+    <div class="container text-center">
+      <small>&copy; 2025 Food. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- CART SIDEPANEL -->
+  <div id="cart-panel" class="cart-panel" aria-hidden="true">
+    <div class="cart-header d-flex justify-content-between align-items-center">
+      <h5 class="mb-0">Your Cart</h5>
+      <button id="close-cart" class="btn-close"></button>
+    </div>
+    <div id="cart-content" class="cart-content mt-3">
+      <!-- items injected here -->
+    </div>
+    <div class="cart-summary mt-auto">
+      <div class="d-flex justify-content-between align-items-center">
+        <strong>Total</strong>
+        <strong id="cart-total">0$</strong>
+      </div>
+      <button id="checkout-btn" class="btn btn-success w-100 mt-3">Checkout</button>
+      <button id="clear-cart" class="btn btn-outline-danger w-100 mt-2">Clear Cart</button>
+    </div>
+  </div>
+
+  <!-- ITEM DETAIL MODAL -->
+  <div class="modal fade" id="itemModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-md">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 id="modal-title" class="modal-title">Item</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img id="modal-img" src="" class="img-fluid rounded mb-3" alt="">
+          <p id="modal-desc"></p>
+          <div class="d-flex justify-content-between align-items-center">
+            <div><strong id="modal-price">0$</strong></div>
+            <div>
+              <button id="modal-add" class="btn btn-warning">Add to cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
